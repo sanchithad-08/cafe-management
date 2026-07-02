@@ -1,0 +1,53 @@
+Item_ID,Item_Name,Category,Price,Stock
+1,Espresso,Beverages,90,50
+2,Cappuccino,Beverages,120,50
+3,Latte,Beverages,130,45
+4,Cold Coffee,Beverages,140,40
+5,Masala Chai,Beverages,50,60
+6,Green Tea,Beverages,60,40
+7,Hot Chocolate,Beverages,150,30
+8,Iced Tea,Beverages,110,35
+9,Veg Sandwich,Snacks,100,30
+10,Grilled Cheese Sandwich,Snacks,120,25
+11,Club Sandwich,Snacks,160,20
+12,French Fries,Snacks,90,40
+13,Nachos,Snacks,150,25
+14,Garlic Bread,Snacks,110,20
+15,Veg Puff,Snacks,40,50
+16,Chicken Puff,Snacks,60,40
+17,Chocolate Croissant,Bakery,80,30
+18,Butter Croissant,Bakery,70,30
+19,Blueberry Muffin,Bakery,90,25
+20,Chocolate Muffin,Bakery,90,25
+21,Donut,Bakery,60,35
+22,Brownie,Bakery,100,30
+23,Cheesecake,Bakery,180,15
+24,Red Velvet Cake,Bakery,190,15
+25,Margherita Pizza,Meals,220,20
+26,Veg Burger,Meals,150,25
+27,Chicken Burger,Meals,180,25
+28,Pasta Alfredo,Meals,200,20
+29,Fried Rice,Meals,170,20
+30,Noodles,Meals,160,20
+31,Paneer Wrap,Meals,140,20
+32,Chicken Wrap,Meals,160,20
+33,Caesar Salad,Meals,150,15
+34,Fruit Salad,Meals,90,20
+35,Vanilla Ice Cream,Desserts,80,30
+36,Chocolate Ice Cream,Desserts,90,30
+37,Strawberry Shake,Desserts,140,20
+38,Oreo Shake,Desserts,150,20
+39,Waffle,Desserts,160,15
+40,Pancake,Desserts,150,15
+41,Mojito,Beverages,120,25
+42,Lemon Iced Tea,Beverages,100,25
+43,Samosa,Snacks,30,60
+44,Veg Roll,Snacks,80,30
+45,Chicken Roll,Snacks,110,30
+46,Cinnamon Roll,Bakery,100,20
+47,Bagel,Bakery,90,20
+48,Veg Momos,Snacks,110,25
+49,Chicken Momos,Snacks,140,25
+50,Cold Brew,Beverages,160,20
+51,Filter Coffee,Beverages,60,50
+52,Mango Smoothie,Desserts,150,20
